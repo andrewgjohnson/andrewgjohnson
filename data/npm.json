@@ -3,7 +3,7 @@
     {
       "repository": "agjjQuery/agjjQuery",
       "package": "@agjjquery/agjjquery",
-      "downloads": 296
+      "downloads": 297
     },
     {
       "repository": "agjjQuery/coding-style",
@@ -13,12 +13,12 @@
     {
       "repository": "andrewgjohnson/agjCalendar",
       "package": "agjcalendar",
-      "downloads": 1081
+      "downloads": 1083
     },
     {
       "repository": "andrewgjohnson/agjVersionless",
       "package": "@agjjquery/agjversionless",
-      "downloads": 544
+      "downloads": 545
     },
     {
       "repository": "andrewgjohnson/eslint-config-google-jsdocless",
