@@ -13,12 +13,12 @@
     {
       "repository": "andrewgjohnson/agjCalendar",
       "package": "agjcalendar",
-      "downloads": 1153
+      "downloads": 1154
     },
     {
       "repository": "andrewgjohnson/agjVersionless",
       "package": "@agjjquery/agjversionless",
-      "downloads": 570
+      "downloads": 572
     },
     {
       "repository": "andrewgjohnson/eslint-config-google-jsdocless",
