@@ -2,9 +2,9 @@
 Platform|Downloads
 --------|---------
 Packagist — *PHP*|350,119
-npm — *TypeScript & JavaScript*|3,155
+npm — *TypeScript & JavaScript*|3,160
 RubyGems — *Ruby*|442
-**Total**|**353,716**
+**Total**|**353,721**
 ## Packagist — *PHP*
 Project|Downloads
 -------|---------
@@ -22,10 +22,10 @@ Project|Downloads
 -------|---------
 [andrewgjohnson/**agjCalendar**](https://github.com/andrewgjohnson/agjCalendar)|[1,206](https://www.npmjs.com/package/agjcalendar)
 [andrewgjohnson/**eslint-config-google-jsdocless**](https://github.com/andrewgjohnson/eslint-config-google-jsdocless)|[753](https://www.npmjs.com/package/eslint-config-google-jsdocless)
-[andrewgjohnson/**agjVersionless**](https://github.com/andrewgjohnson/agjVersionless)|[588](https://www.npmjs.com/package/@agjjquery/agjversionless)
-[agjjQuery/**agjjQuery**](https://github.com/agjjQuery/agjjQuery)|[320](https://www.npmjs.com/package/@agjjquery/agjjquery)
-[agjjQuery/**coding-style**](https://github.com/agjjQuery/coding-style)|[288](https://www.npmjs.com/package/@agjjquery/coding-style)
-**Total**|**3,155**
+[andrewgjohnson/**agjVersionless**](https://github.com/andrewgjohnson/agjVersionless)|[589](https://www.npmjs.com/package/@agjjquery/agjversionless)
+[agjjQuery/**agjjQuery**](https://github.com/agjjQuery/agjjQuery)|[322](https://www.npmjs.com/package/@agjjquery/agjjquery)
+[agjjQuery/**coding-style**](https://github.com/agjjQuery/coding-style)|[290](https://www.npmjs.com/package/@agjjquery/coding-style)
+**Total**|**3,160**
 
 ## RubyGems — *Ruby*
 Project|Downloads
