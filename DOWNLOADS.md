@@ -2,9 +2,9 @@
 Platform|Downloads
 --------|---------
 Packagist — *PHP*|350,467
-npm — *TypeScript & JavaScript*|3,167
+npm — *TypeScript & JavaScript*|3,166
 RubyGems — *Ruby*|447
-**Total**|**354,081**
+**Total**|**354,080**
 ## Packagist — *PHP*
 Project|Downloads
 -------|---------
@@ -23,9 +23,9 @@ Project|Downloads
 [andrewgjohnson/**agjCalendar**](https://github.com/andrewgjohnson/agjCalendar)|[1,207](https://www.npmjs.com/package/agjcalendar)
 [andrewgjohnson/**eslint-config-google-jsdocless**](https://github.com/andrewgjohnson/eslint-config-google-jsdocless)|[756](https://www.npmjs.com/package/eslint-config-google-jsdocless)
 [andrewgjohnson/**agjVersionless**](https://github.com/andrewgjohnson/agjVersionless)|[593](https://www.npmjs.com/package/@agjjquery/agjversionless)
-[agjjQuery/**agjjQuery**](https://github.com/agjjQuery/agjjQuery)|[321](https://www.npmjs.com/package/@agjjquery/agjjquery)
+[agjjQuery/**agjjQuery**](https://github.com/agjjQuery/agjjQuery)|[320](https://www.npmjs.com/package/@agjjquery/agjjquery)
 [agjjQuery/**coding-style**](https://github.com/agjjQuery/coding-style)|[290](https://www.npmjs.com/package/@agjjquery/coding-style)
-**Total**|**3,167**
+**Total**|**3,166**
 
 ## RubyGems — *Ruby*
 Project|Downloads
