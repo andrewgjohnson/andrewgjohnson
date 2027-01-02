@@ -3,8 +3,8 @@ Platform|Downloads
 --------|---------
 Packagist — *PHP*|351,667
 npm — *TypeScript & JavaScript*|3,264
-RubyGems — *Ruby*|490
-**Total**|**355,421**
+RubyGems — *Ruby*|491
+**Total**|**355,422**
 ## Packagist — *PHP*
 Project|Downloads
 -------|---------
@@ -30,6 +30,6 @@ Project|Downloads
 ## RubyGems — *Ruby*
 Project|Downloads
 -------|---------
-[andrewgjohnson/**open-source-documentation-jekyll-theme**](https://github.com/andrewgjohnson/open-source-documentation-jekyll-theme)|[490](https://rubygems.org/gems/open-source-documentation-jekyll-theme)
-**Total**|**490**
+[andrewgjohnson/**open-source-documentation-jekyll-theme**](https://github.com/andrewgjohnson/open-source-documentation-jekyll-theme)|[491](https://rubygems.org/gems/open-source-documentation-jekyll-theme)
+**Total**|**491**
 
